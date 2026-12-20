@@ -17,8 +17,8 @@ print("Sum of list items:", total)
 
 
 ## Output
+<img width="347" height="27" alt="image" src="https://github.com/user-attachments/assets/114d4e18-3cb1-49de-9ceb-f81229197dd8" />
 
-![Uploading image.png…]()
 
 ## Result
 Thus, the Python program to calculate the sum of all elements in a list using the built-in sum() function was executed successfully.
